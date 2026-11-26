@@ -105,3 +105,17 @@ supabase/.env
 !.vscode/extensions.json
 .DS_Store
 Thumbs.db
+
+# Marketing render from /brag (Hyperframes). Build output, not source: the
+# MP4 is regenerated from composition/ and weighs more than the code does.
+brag-output/
+
+# The /brag skill, installed by `npx skills add`. 16.5 MB of its 17 MB is
+# third-party CC-BY music and sound effects, which have no business in a
+# Flutter app's history. skills-lock.json pins the exact commit, so
+#
+#   npx skills add https://github.com/latent-spaces/brag --skill brag
+#
+# restores the identical thing. Remove these two lines to vendor it instead.
+.agents/
+.claude/skills/
